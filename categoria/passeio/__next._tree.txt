@@ -1,6 +1,6 @@
-:HL["/7pet-temas/_next/static/chunks/099t1iijpzryb.css","style"]
+:HL["/7pet-temas/_next/static/chunks/239r7oi1dic04.css","style"]
 :HL["/7pet-temas/images/logo-7pet.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"passeio","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"categoria","h":64,"c":"$Q2"}]]
-0:{"b":"wlyQjTfDhv738uHwiAp-M","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"AGxbbA2u0CPUvG6o6ssgZ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
