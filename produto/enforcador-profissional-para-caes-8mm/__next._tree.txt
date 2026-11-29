@@ -1,5 +1,5 @@
-:HL["/7pet-temas/_next/static/chunks/316-9ycprs0df.css","style"]
+:HL["/7pet-temas/_next/static/chunks/2ubb42kkou0r6.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"enforcador-profissional-para-caes-8mm","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":64,"c":"$Q2"}]]
-0:{"b":"glf5ZwQ5GwvFNvcjd3Yow","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"NPmnYEU8h9-74IWI7vKLw","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
