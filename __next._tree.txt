@@ -1,3 +1,3 @@
-:HL["/7pet-temas/_next/static/chunks/34r1-cbh1zu4f.css","style"]
+:HL["/7pet-temas/_next/static/chunks/316-9ycprs0df.css","style"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"eLN1IbwGFiw2T1z-kIIHj","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"dwmgg3XQPDmYzpn7p8sTd","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
