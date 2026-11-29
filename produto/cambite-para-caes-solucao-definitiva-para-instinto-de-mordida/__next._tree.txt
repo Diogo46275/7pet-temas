@@ -1,6 +1,6 @@
-:HL["/7pet-temas/_next/static/chunks/2sr8_ze1ln5nt.css","style"]
+:HL["/7pet-temas/_next/static/chunks/05fj3cisduvq8.css","style"]
 :HL["/7pet-temas/images/logo-7pet.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"cambite-para-caes-solucao-definitiva-para-instinto-de-mordida","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":64,"c":"$Q2"}]]
-0:{"b":"Eqai0C5y5qwXpd_DY2MAY","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"NiSAV-MVOC9RILcRWII2j","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
