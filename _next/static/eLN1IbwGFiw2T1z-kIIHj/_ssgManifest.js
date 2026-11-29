@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[animal]","\u002F[animal]\u002F[sub]","\u002Fcategoria\u002F[slug]","\u002Fproduto\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
