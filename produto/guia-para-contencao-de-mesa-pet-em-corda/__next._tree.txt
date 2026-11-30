@@ -1,6 +1,6 @@
-:HL["/7pet-temas/_next/static/chunks/41morq1bvbz2-.css","style"]
+:HL["/7pet-temas/_next/static/chunks/3qer2rg3den3m.css","style"]
 :HL["/7pet-temas/images/logo-7pet.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"guia-para-contencao-de-mesa-pet-em-corda","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":64,"c":"$Q2"}]]
-0:{"b":"dpMXMuj6CTsTS_rl-tbho","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ecvwRlia6ya7W9ZJsS3q7","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

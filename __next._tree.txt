@@ -1,7 +1,7 @@
-:HL["/7pet-temas/_next/static/chunks/41morq1bvbz2-.css","style"]
+:HL["/7pet-temas/_next/static/chunks/3qer2rg3den3m.css","style"]
 :HL["/7pet-temas/images/logo-7pet.png","image"]
 :HL["/7pet-temas/img/MOL-006/capa.webp","image",{"imageSrcSet":"/7pet-temas/img/MOL-006/capa-m.webp 400w, /7pet-temas/img/MOL-006/capa.webp 800w","imageSizes":"144px","fetchPriority":"high"}]
 :HL["/7pet-temas/img/MOL-028/capa.webp","image",{"imageSrcSet":"/7pet-temas/img/MOL-028/capa-m.webp 400w, /7pet-temas/img/MOL-028/capa.webp 800w","imageSizes":"144px","fetchPriority":"high"}]
 :HL["/7pet-temas/img/6UXQEZKV5/capa.webp","image",{"imageSrcSet":"/7pet-temas/img/6UXQEZKV5/capa-m.webp 400w, /7pet-temas/img/6UXQEZKV5/capa.webp 800w","imageSizes":"144px","fetchPriority":"high"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"dpMXMuj6CTsTS_rl-tbho","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ecvwRlia6ya7W9ZJsS3q7","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
