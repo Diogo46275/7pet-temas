@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"peitoral-brutus-titan","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":64,"c":"$Q2"}]]
-0:{"b":"5md8hHkFLaSWem6xuMjHg","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"bp7LGYHaOe1IblpECPPRH","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
