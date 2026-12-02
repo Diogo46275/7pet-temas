@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"coleira-cabresto-para-treinamento-modelo-inspirado-no-canny-collar","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":64,"c":"$Q2"}]]
-0:{"b":"nCHWMIlYu82505-72QYdg","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"oFJQ3YnwZ2Dq2Kmcc14Ki","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
